@@ -1,0 +1,154 @@
+#define ? where 1:0
+#define ! where 0:1
+#define = where 1:1
+#define _ where 0:0
+#define N where 1 A N
+#define let N where 1 A N
+#define erase N where 0 A N
+#define delete N where 2 A N
+#define if A? B C where A? B:C
+#define jamp A? B:C where A? B:C
+#define loop A B C where A:B:C:A
+#define block A? B C where A? C:B
+#define start A end where start:A:end
+#define select A? B C D ... where A? B:C:D:...
+#define ... where start: ... :end
+#define macro A start B end where A = start:B:end
+#define func A start B end where A = start:B:end
+#define call A where <-A
+#define ret A where ->A
+#define push A where +A
+#define pop A where -A
+#define dup A where ++A
+#define swap A B where B A
+#define over A B where A B C
+#define rot A B C where B C A
+#define drop A where _
+#define add A B where A + B
+#define sub A B where A - B
+#define mul A B where A * B
+#define div A B where A / B
+#define mod A B where A % B
+#define and A B where A & B
+#define or A B where A | B
+#define xor A B where A ^ B
+#define not A where ~A
+#define shl A B where A << B
+#define shr A B where A >> B
+#define eq A B where A == B
+#define neq A B where A != B
+#define lt A B where A < B
+#define gt A B where A > B
+#define lte A B where A <= B
+#define gte A B where A >= B
+#define print A where !A
+#define read A where ?A
+#define halt where 0
+#define nop where 1
+#define wait A where sleep A
+#define time A where clock A
+#define rand A where random A
+#define input A where in A
+#define output A where out A
+#define file A where open A
+#define close A where close A
+#define readfile A B where read A B
+#define writefile A B where write A B
+#define length A where len A
+#define concat A B where A ++ B
+#define slice A B where A:A:A
+#define index A B where A[B]
+#define map A B where map A => B
+#define filter A B where filter A => B
+#define reduce A B where reduce A:(A => B)
+#define foreach A B where for A do B
+#define while A B where loop A B
+#define try A B where catch A B
+#define throw A where raise A
+#define class A start B end where class A = start:B:end
+#define new A where create A
+#define this where self
+#define super where parent
+#define extends A where inherits A
+#define interface A start B end where interface A = start:B:end what is  A
+#define implements A where conforms A
+#define package A where module A
+#define import A where use A
+#define export A where expose A
+#define doc A where /// A
+#define test A start B end where test A = start:B:end not being
+#define assert A where check A
+#define debug A where log A
+#define profile A where measure A
+#define benchmark A where time A
+#define version A where ver A
+#define license A where lic A
+#define author A where auth A
+#define date A where date A
+#define todo A where FIXME A
+#define note A where NOTE A
+#define example A where EXAMPLE A
+#define deprecated A where DEPRECATED A
+#define experimental A where EXPERIMENTAL A
+#define stable A where STABLE A
+#define unstable A where UNSTABLE A
+#define optimize A where OPTIMIZE A
+#define secure A where SECURE A
+#define portable A where PORTABLE A
+#define scalable A where SCALABLE A
+#define maintainable A where MAINTAINABLE A
+#define readable A where READABLE A
+#define writable A where WRITABLE A
+#define reusable A where REUSABLE A
+#define efficient A where EFFICIENT A
+#define robust A where ROBUST A
+#define flexible A where FLEXIBLE A
+#define modular A where MODULAR A
+#define extensible A where EXTENSIBLE A
+#define configurable A where CONFIGURABLE A
+#define testable A where TESTABLE A
+#define documented A where DOCUMENTED A
+#define internationalized A where I18N A
+#define localized A where L10N A
+#define accessible A where ACCESSIBLE A
+#define compliant A where COMPLIANT A
+#define standard A where STANDARD A
+#define custom A where CUSTOM A
+#define advanced A where ADVANCED A
+#define beginner A where BEGINNER A
+#define expert A where EXPERT A
+#define tutorial A where TUTORIAL A
+#define guide A where GUIDE A
+#define reference A where REFERENCE A
+#define faq A where FAQ A
+#define glossary A where GLOSSARY A
+#define index A where INDEX A
+#define changelog A where CHANGELOG A
+#define roadmap A where ROADMAP A
+#define contribution A where CONTRIBUTION A
+#define community A where COMMUNITY A
+#define support A where SUPPORT A
+#define feedback A where FEEDBACK A
+#define sponsorship A where SPONSORSHIP A
+#define donation A where DONATION A
+#define advertisement A where ADVERTISEMENT A
+#define partnership A where PARTNERSHIP A
+#define collaboration A where COLLABORATION A
+#define innovation A where INNOVATION A
+#define creativity A where CREATIVITY A
+#define inspiration A where INSPIRATION A
+#define motivation A where MOTIVATION A
+#define success A where SUCCESS A
+#define failure A where FAILURE A
+#define learning A where LEARNING A
+#define growth A where GROWTH A
+#define improvement A where IMPROVEMENT A
+#define excellence A where EXCELLENCE A
+#define leadership A where LEADERSHIP A
+#define teamwork A where TEAMWORK A
+#define communication A where COMMUNICATION A
+#define collaboration A where COLLABORATION A
+#define innovation A where INNOVATION A
+#define creativity A where CREATIVITY A
+#define inspiration A where INSPIRATION A
+

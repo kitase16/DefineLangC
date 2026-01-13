@@ -1,0 +1,13 @@
+#define let N where 1 A N
+#define erase N where 0 A N
+#define delete N where 2 A N
+#define if A? B C   where A? B:C 
+#define jamp A? B   where A? B C:B
+#define loop A B C  where A:B:C jamp D? A
+#define block A? B C where jamp A? C:B 
+#define start A end where start:A:end
+#define select A? B C D where A? B:C:D:...
+#define ...     where start: ... :end
+#define macro A start B end where A = start:B:end
+
+  	
